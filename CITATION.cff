@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "OmniOS (agentdryrun Gateway): approvals, limits and a tamper-evident record for AI agents"
+title: "OmniOS: an approval gateway and tamper-evident log for AI agents"
 type: software
 authors:
   - alias: "ntinosgkiou-code"
